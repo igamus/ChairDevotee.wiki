@@ -29,6 +29,7 @@ store = {
         },
         ReviewImages: [imagesData],
       },
+      [orderedList]: [],
     },
     // When on the user's reviews, use the user slice.
     user: {
