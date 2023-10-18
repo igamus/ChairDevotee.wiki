@@ -1,6 +1,4 @@
-# Welcome to the `API-Project-AirBnB` wiki!
-
-We may update with a clever conceit and name later. For now, we'll stick with the functional development name of `API-Project-AirBnB`, with the tentative final name of `ShareVIP`.
+# Welcome to the `ChairDevotee` wiki!
 
 # Backend links
 * [API Routes](https://github.com/igamus/API-Project-AirBnB/wiki/API-Routes)
@@ -13,8 +11,12 @@ We may update with a clever conceit and name later. For now, we'll stick with th
 * [Advice on structuring conditionals](https://github.com/igamus/API-Project-AirBnB/wiki/Articles#writing-clear-conditionals)
 
 # Future tasks
-* CSS
-* Rebrand as **ChairDevotee**
-* Round out review functionality with the ability to **update reviews** and a **manage reviews panel**
-* Implementing the Booking CRUD feature
+~~* CSS~~
+~~* Rebrand as **ChairDevotee**~~
+~~* Round out review functionality with the ability to **update reviews** and a **manage reviews panel**~~
+~~* Implementing the Booking CRUD feature~~
+* Integrate the **Google Maps API**
+* Integrate **AWS**
+* Integrate **websockets**
 * **Spots search**
+* **SortBy** features
